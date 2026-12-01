@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T09:20:15.008892+00:00",
+  "as_of": "2026-12-01T09:35:20.610962+00:00",
   "strategy": "grid_dca_hybrid_v2",
   "version": "2.1",
   "config": {
@@ -19,7 +19,7 @@
     "regime_candle_interval": "1h"
   },
   "current_regime": "grid",
-  "adx_value": 24.325081,
+  "adx_value": 24.470176,
   "grid_levels": {
     "FRAXDAI": {
       "center_price": 0.4617,
@@ -116,47 +116,57 @@
   },
   "indicators": {
     "WBTCDAI": {
-      "adx": 24.33,
-      "ema50": 59801.4995,
-      "rsi": 67.42,
+      "adx": 24.47,
+      "ema50": 59814.0791,
+      "rsi": 75.79,
       "regime": "sideways",
       "raw_regime": "sideways"
     },
     "WETHDAI": {
       "adx": 25.49,
-      "ema50": 1667.2347,
-      "rsi": 61.06,
+      "ema50": 1667.4974,
+      "rsi": 67.32,
       "regime": "sideways",
       "raw_regime": "sideways"
     },
     "WSOLDAI": {
-      "adx": 28.04,
-      "ema50": 71.9367,
-      "rsi": 54.64,
+      "adx": 28.2,
+      "ema50": 71.9536,
+      "rsi": 66.01,
       "regime": "sideways",
       "raw_regime": "sideways"
     }
   },
   "prices": {
-    "WBTCDAI": 60877.99,
-    "WETHDAI": 1703.31,
-    "WSOLDAI": 73.28
+    "WBTCDAI": 61198.77,
+    "WETHDAI": 1710.01,
+    "WSOLDAI": 73.71
   },
   "positions": [
     {
       "symbol": "WBTCDAI",
-      "qty": 0.05140533751860169,
+      "qty": 0.04322170335413995,
       "entry_price": 60319.3875,
       "entry_time": 1795791032,
       "last_sell_time": null,
       "high_since_entry": 0.0,
       "dca_level": 1,
       "avg_entry_price": 59284.11291033931,
-      "total_invested": 3047.5198336468848,
+      "total_invested": 2562.3603418240245,
       "last_dca_time": 0
     }
   ],
   "trades": [
+    {
+      "id": 2493,
+      "symbol": "WBTCDAI",
+      "side": "SELL",
+      "qty": 0.008183634164461745,
+      "price": 61097.5503,
+      "ts": 1796117718,
+      "fee": 0.7499999999999999,
+      "regime": "sideways"
+    },
     {
       "id": 2492,
       "symbol": "WBTCDAI",
@@ -2146,24 +2156,9 @@
       "ts": 1794493786,
       "fee": 0.75,
       "regime": "sideways"
-    },
-    {
-      "id": 2292,
-      "symbol": "WETHDAI",
-      "side": "BUY",
-      "qty": 0.24785017238970894,
-      "price": 2017.3477999999998,
-      "ts": 1794489263,
-      "fee": 0.75,
-      "regime": "sideways"
     }
   ],
   "equity": [
-    {
-      "ts": 1792497829,
-      "equity": 18821.028354433583,
-      "cash": 5715.41830471922
-    },
     {
       "ts": 1792498733,
       "equity": 18830.04153004426,
@@ -9658,9 +9653,27 @@
       "ts": 1793853989,
       "equity": 17937.30725029878,
       "cash": 12069.676838455845
+    },
+    {
+      "ts": 1793854893,
+      "equity": 17906.035978199703,
+      "cash": 12069.676838455845
     }
   ],
   "metrics": [
+    {
+      "ts": 1796117720,
+      "duration_ms": 2415,
+      "status": "ok",
+      "buys": 0,
+      "sells": 1,
+      "trades": 1,
+      "fees": 0.7499999999999999,
+      "positions": 1,
+      "equity": 14194.399161455276,
+      "cash": 11549.284078877037,
+      "note": ""
+    },
     {
       "ts": 1796116814,
       "duration_ms": 1840,
@@ -12247,29 +12260,16 @@
       "equity": 14189.8019656943,
       "cash": 5735.903594265736,
       "note": ""
-    },
-    {
-      "ts": 1795936729,
-      "duration_ms": 1794,
-      "status": "ok",
-      "buys": 0,
-      "sells": 0,
-      "trades": 0,
-      "fees": 0.0,
-      "positions": 3,
-      "equity": 14170.918490732902,
-      "cash": 5735.903594265736,
-      "note": ""
     }
   ],
   "rolling": {
-    "fees_24h": 12.06,
-    "fees_7d": 77.7489,
-    "pnl_24h": 1027.9433,
-    "pnl_7d": 10754.8589,
-    "trades_24h": 18,
-    "trades_7d": 68
+    "fees_24h": 12.81,
+    "fees_7d": 78.4989,
+    "pnl_24h": 1527.1933,
+    "pnl_7d": 11254.1089,
+    "trades_24h": 19,
+    "trades_7d": 69
   },
-  "live_cash": 11050.03,
-  "live_equity": 14179.49
+  "live_cash": 11549.28,
+  "live_equity": 14194.4
 }
